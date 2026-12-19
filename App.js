@@ -1,21 +1,22 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-const parent = React.createElement(
-  "div",
-  { id: "parent" },
 
-  React.createElement("div", { id: "child-1" }, [
-    React.createElement("h1", {}, "H1 tag"),
-    React.createElement("h2", {}, "H2 tag"),
-    React.createElement("h3", {}, "H3 tag"),
-  ]),
+const Header = () => {
+  return (
+    <div>
+      <h1>Namaste React</h1>
+    </div>
+  );
+};
 
-  React.createElement("div", { id: "child-2" }, [
-    React.createElement("h1", {}, "H1 tag"),
-    React.createElement("h2", {}, "H2 tag"),
-    React.createElement("h3", {}, "H3 tag"),
-  ]),
-);
+const Head = () => {
+  return (
+    <div>
+      <Header />
+      <p>Episode - 03 </p>
+    </div>
+  );
+};
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
-root.render(parent);
+root.render(<Head />);
